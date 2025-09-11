@@ -1,0 +1,1 @@
+source venv/bin/activate && python3 src/main.py && python3 src/worker_main.py
